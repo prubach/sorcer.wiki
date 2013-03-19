@@ -1,0 +1,16 @@
+* modules
+** examples
+** providers
+*** jobber
+**** jobber-dl
+** sorcer-core   <small>implementacje wbudowanych usług</small>
+** sorcer-dl
+
+Podział na moduły
+* *-api - API publiczne
+* *-service - implementacja serwisu, zależy od API
+* *-proxy - implementacja proxy (klienta)
+
+* api powinien zależeć tylko od innych modułów api
+* service powinien zależeć tylko od modułów api
+* proxy powinien zależeć tylko od modułów api
