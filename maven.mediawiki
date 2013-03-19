@@ -16,3 +16,4 @@ Podział na moduły
 * api powinien zależeć tylko od innych modułów api
 * service powinien zależeć tylko od modułów api, może też zależeć od swojego proxy
 * proxy powinien zależeć tylko od modułów api
+do ustalenia - zależność z proxy do sorcer-core
