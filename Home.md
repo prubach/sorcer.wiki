@@ -1,1 +1,2 @@
-Welcome to the sorcer wiki!
+[Pomysły](pomysły)
+[Maven](maven)
