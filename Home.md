@@ -1,3 +1,3 @@
-[Pomysły](pomysły)
+[Pomysły](wiki/pomysły)
 
-[Maven](maven)
+[Maven](wiki/maven)
