@@ -13,6 +13,7 @@ Moduły sorcera
 ** sorcer-start
 *** URLStreamHandlerFactory
 *** ~/.sorcer.env
+*** logback.xml
 
 Podział na moduły
 * *-api - API publiczne
