@@ -8,15 +8,20 @@ Moduły sorcera
 ** sorcer-service
 ** sorcer-api (api prowiderów)
 *** interfejsy providerów
-** sorcer-prv-common
+** provider-common
 *** ServiceProvider
+** sorcer-start
+*** URLStreamHandlerFactory
+*** ~/.sorcer.env
 
 Podział na moduły
 * *-api - API publiczne
-* *-service - implementacja serwisu, zależy od API
+** zawiera klasy wymagane przez klientów w czasie kompilacji (i wykonania, więc ląduje w codebase)
+** może zależeć tylko od innych modułów api
 * *-proxy - implementacja proxy (klienta)
+** powinien zależeć tylko od modułów api
+** zawiera klasy wymagane przez klientów w czasie wykonania (ląduje w codebase)
+* *-service - implementacja serwisu, zależy od API
+** może zależeć tylko od modułów api oraz od swojego proxy (i provider-common)
 
-* api powinien zależeć tylko od innych modułów api
-* service powinien zależeć tylko od modułów api, może też zależeć od swojego proxy
-* proxy powinien zależeć tylko od modułów api
-do ustalenia - zależność z proxy do sorcer-core
+
