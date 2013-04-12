@@ -4,9 +4,12 @@ Moduły sorcera
 ** providers
 *** jobber
 **** jobber-dl (jobber-proxy)
-** sorcer-core   <small>implementacje wbudowanych usług</small>
-** sorcer-dl (sorcer-proxy)
-** sorcer-api
+** sorcer-core
+** sorcer-service
+** sorcer-api (api prowiderów)
+*** interfejsy providerów
+** sorcer-prv-common
+*** ServiceProvider
 
 Podział na moduły
 * *-api - API publiczne
