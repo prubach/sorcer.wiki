@@ -60,7 +60,7 @@ wersja dla pojedynczego serwisu
 	</plugins>
 </build>
 ```
-providerName - nazwa prowidera, domyślnie ${artifactId} po odłączeniu '-provider'. Jeśli nazwa projektu nie kończy się z '-requestor', należy podać providerName
+providerName - nazwa prowidera, domyślnie ${artifactId} po odłączeniu '-provider'. Jeśli nazwa projektu nie kończy się z '-provider', należy podać providerName
 
 elementy configuration/api, configuration/proxy, configuration/ui - koordynaty odpowiednich modułów. Domyślnie użyte są nazwy wyprowadzone z bieżącego artefaktu:
 * ${project.groupId}:${providerName}-api
