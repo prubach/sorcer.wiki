@@ -1,6 +1,6 @@
 Maven
 
-= Moduły sorcera =
+== Moduły sorcera ==
 
 * modules
 ** examples
@@ -21,7 +21,7 @@ Maven
 ** artefakt
 ** sorcer-maven-plugin
 
-= Podział na moduły =
+== Podział na moduły ==
 * *-api - API publiczne
 ** zawiera klasy wymagane przez klientów w czasie kompilacji (i wykonania, więc ląduje w codebase)
 ** może zależeć tylko od innych modułów api
@@ -30,8 +30,7 @@ Maven
 ** zawiera klasy wymagane przez klientów w czasie wykonania (ląduje w codebase)
 * *-service - implementacja serwisu, zależy od API
 ** może zależeć tylko od modułów api oraz od swojego proxy (i provider-common)
-= Użycie pluginów =
-wersja dla pojedynczego serwisu
+== Użycie pluginów ==
 ```xml
 <build>
 	<plugins>
