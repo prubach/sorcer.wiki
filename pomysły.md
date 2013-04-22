@@ -24,8 +24,9 @@ Sorcer będzie kopiował config do katalogu z konfiguracjami i użytkownik będz
   </tr>
  </table></td></tr>
  <tr><td><table><caption>base</caption>
-  <tr><td>rio-start</td></tr>
-  <tr><td>river</td></tr>
-  <tr><td>sorcer-start (boot)</td></tr>
+  <tr>
+   <td>rio-start</td>
+   <td>river</td>
+   <td>sorcer-start (boot)</td></tr>
  </table></td></tr>
 </table>
