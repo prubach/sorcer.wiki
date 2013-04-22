@@ -45,7 +45,7 @@ wersja dla pojedynczego serwisu
 				<providerName>first</providerName>
 				<api>
 					<groupId>com.sorcersoft.first</groupId>
-					<artifactId>first-proxy</artifactId>
+					<artifactId>first-api</artifactId>
 				</api>
 				<proxy>
 					<groupId>com.sorcersoft.first</groupId>
@@ -53,7 +53,7 @@ wersja dla pojedynczego serwisu
 				</proxy>
 				<ui>
 					<groupId>com.sorcersoft.first</groupId>
-					<artifactId>first-proxy</artifactId>
+					<artifactId>first-ui</artifactId>
 				</ui>
 			</configuration>
 		</plugin>
