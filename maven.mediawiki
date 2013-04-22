@@ -1,4 +1,7 @@
-Moduły sorcera
+Maven
+
+= Moduły sorcera =
+
 * modules
 ** examples
 ** providers
@@ -12,10 +15,13 @@ Moduły sorcera
 *** ServiceProvider
 ** sorcer-start
 *** URLStreamHandlerFactory
-*** ~/.sorcer.env
+*** ładowanie ~/.sorcer.env
 *** logback.xml
+* tools
+** artefakt
+** sorcer-maven-plugin
 
-Podział na moduły
+= Podział na moduły =
 * *-api - API publiczne
 ** zawiera klasy wymagane przez klientów w czasie kompilacji (i wykonania, więc ląduje w codebase)
 ** może zależeć tylko od innych modułów api
@@ -24,5 +30,43 @@ Podział na moduły
 ** zawiera klasy wymagane przez klientów w czasie wykonania (ląduje w codebase)
 * *-service - implementacja serwisu, zależy od API
 ** może zależeć tylko od modułów api oraz od swojego proxy (i provider-common)
+= Użycie pluginów =
+wersja dla pojedynczego serwisu
+```xml
+<build>
+	<plugins>
+		<plugin>
+			<groupId>org.sorcersoft.sorcer</groupId>
+			<artifactId>sorcer-maven-plugin</artifactId>
+			<goals>
+				<goal>sorcer</goal>
+			</goals>
+			<configuration>
+				<providerName>first</providerName>
+				<api>
+					<groupId>com.sorcersoft.first</groupId>
+					<artifactId>first-proxy</artifactId>
+				</api>
+				<proxy>
+					<groupId>com.sorcersoft.first</groupId>
+					<artifactId>first-proxy</artifactId>
+				</proxy>
+				<ui>
+					<groupId>com.sorcersoft.first</groupId>
+					<artifactId>first-proxy</artifactId>
+				</ui>
+			</configuration>
+		</plugin>
+	</plugins>
+</build>
+```
+providerName - nazwa prowidera, domyślnie ${artifactId} po odłączeniu '-provider'. Jeśli nazwa projektu nie kończy się z '-requestor', należy podać providerName
 
+elementy configuration/api, configuration/proxy, configuration/ui - koordynaty odpowiednich modułów. Domyślnie użyte są nazwy wyprowadzone z bieżącego artefaktu:
+* ${project.groupId}:${providerName}-api
+* ${project.groupId}:${providerName}-proxy
+* ${project.groupId}:${providername}-ui
 
+Wymienione artefakty muszą znaleźć się w sekcji dependencies. Wszystkie zależności z scope=runtime lub compile zastaną dołączone do classpath providera. Ponieważ  proxy i ui powinny zlaeźć się tylko w codebase, należy podać zależność w scope=provided.
+
+Wszystkie zależności modułów ui oraz proxy zostaną dołączone do codebase providea.
