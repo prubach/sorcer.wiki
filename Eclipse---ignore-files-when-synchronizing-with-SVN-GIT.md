@@ -1,0 +1,1 @@
+To ignore certain types of files go to Eclipse -> Window -> Preferences -> Team -> Ignored Resources
