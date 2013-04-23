@@ -1,13 +1,13 @@
-# Prerequisites
+## Prerequisites
 * [Java 1.6 (Oracle/Sun)](http://www.oracle.com/technetwork/java/javase/downloads/jdk6downloads-1902814.html) (Please do not use any other version or provider)
 * [Maven 3.0](http://maven.apache.org/download.cgi)
 * IDE (any will do, but wi'll be using [IntelliJ Idea](http://www.jetbrains.com/idea/download/index.html))
 
-# Required system properties
+## Required system properties
 JAVA_HOME - your java installation directory
 M2_HOME - your maven installation directory
 SORCER_HOME - your sorcer installation directory
-# Configuring Maven
+## Configuring Maven
 Make sure you have .m2/settings.xml file in your home directory containing this fragment:
 ```xml
 <settings xmlns="http://maven.apache.org/settings/1.0.0"
@@ -45,4 +45,4 @@ Make sure you have .m2/settings.xml file in your home directory containing this 
 </settings>
 ```
 
-# Creating new project
+## Creating new project
