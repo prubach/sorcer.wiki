@@ -1,0 +1,40 @@
+= Creating new provider with Maven =
+== Prerequisites ==
+* Java 1.6
+* Maven 3.0
+* Eclipse with m2e (maven) plugin
+* Sorcer distribution
+* (before official Sorcer release) Maven settings.xml updated for Sorcer
+
+== Creating the project (archetype version 1.0.0-alfa-3) ==
+<ol>
+<li>Go to directory which will be the parent of your new project</li>
+<li>Call maven to use the archetype
+<pre>mvn archetype:generate -DarchetypeGroupId=org.sorcersoft.sorcer -DarchetypeArtifactId=sorcer-provider</pre>
+or
+<pre>mvn archetype:generate -Dfilter=org.sorcersoft.sorcer:</pre>
+</li>
+<li>Answer questions:
+<ol>
+<li>groupId: Usually you organisation's reversed domain name, e.g. com.sorcersoft</li>
+<li>artifactId: Project name and project directory name, e.g. myprovider1</li>
+<li>package: Java package for your provider classes, by default groupId is used</li>
+<li>providerClass: Java class name of your provider</li>
+<li>serviceDescription: Description of your provider. Value will be used in service browser</li>
+<li>serviceName: The name of your service</li>
+</ol>
+<li>Confirm properties configuration
+<p>This is the time to accept or modify all values, including the default ones. If everything is OK, press Y.</p>
+</li>
+<li>Import your maven projects to eclipse</li>
+<li>You may remove -sui (service UI) or project if you're not going to use graphical user interface in your provider. You may also remove -proxy project if your provider is going to use thin client proxy. Don't forget to remove corresponding <nowiki><module></nowiki> entry from pom.xml after you remove module itself.</li>
+</ol>
+== Starting provider ==
+<ol>
+<li>Start Sourcer</li>
+<li>Start provider (from console in project directory):
+<pre>ant -f [serviceName]-prv/boot.xml</pre></li>
+</ol>
+== Testing provider ==
+To test your provider start sample requestor (client):
+ ant -f [serviceName]-req/run.xml
