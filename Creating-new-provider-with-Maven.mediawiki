@@ -27,11 +27,11 @@ or
 <p>This is the time to accept or modify all values, including the default ones. If everything is OK, press Y.</p>
 </li>
 <li>Import your maven projects to eclipse</li>
-<li>You may remove -sui (service UI) or project if you're not going to use graphical user interface in your provider. You may also remove -proxy project if your provider is going to use thin client proxy. Don't forget to remove corresponding <nowiki><module></nowiki> entry from pom.xml after you remove module itself.</li>
+<li>You may remove the -sui (service UI) project if you're not going to use a graphical user interface in your provider. You may also remove the -proxy project if your provider is going to use a thin client proxy. Don't forget to remove the corresponding <nowiki><module></nowiki> entry from pom.xml after you remove the module itself.</li>
 </ol>
 == Starting provider ==
 <ol>
-<li>Start Sourcer</li>
+<li>Start Sorcer</li>
 <li>Start provider (from console in project directory):
 <pre>ant -f [serviceName]-prv/boot.xml</pre></li>
 </ol>
