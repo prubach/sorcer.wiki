@@ -1,15 +1,18 @@
 = Getting started with Sorcer =
 
 == Prerequisites ==
-* Java JDK 1.6 or newer
+* Java JDK 1.6 or newer, preferably Oracle Java JDK 1.7.
 * Maven 3.0 (http://maven.apache.org)
 * Ant 1.7 or newer (http://maven.apache.org)
 
-Sorcer is cross-platform, so any OS supporting Java 1.6 or higher should be ok but the current distribution was tested on Windows XP/7 32/64bit, Linux (Debian/Ubuntu) and Mac OS X.
+Sorcer is cross-platform, so any OS supporting Java 1.6 or higher should be ok but the current distribution was tested on Windows XP/7 32/64bit, Linux (Debian/Ubuntu) 32/64bit and Mac OS X.
 
 == Installation ==
 
 Go to our download page and pick the most suitable distribution:
 * if you're running Windows - use the Windows EXE setup file
-* on other OSes use the JAR installer. After you've downloaded the file you can try double-clicking it, however, depending on your OS configuration this may not invoke the installer. In that case run <pre>java -jar sorcer-1.0-setup.jar</pre> from terminal.
+* on other OSes use the JAR installer. After you've downloaded the file you can try double-clicking it, however, depending on your OS configuration this may not invoke the installer. In that case open a terminal window and run <pre>java -jar sorcer-1.0-setup.jar</pre>
+* if you prefer a manual install please use the zip file.
+
+Setting SORCER_HOME environment variable. 
 
