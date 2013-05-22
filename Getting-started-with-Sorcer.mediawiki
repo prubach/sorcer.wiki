@@ -62,5 +62,19 @@ and then start the basic services without the codeserver by running:
 
 * To start the Sorcer Network Shell please run:
 <pre>SORCER_HOME/bin/nsh</pre>
-On UNIX you can use the rlwrap utility to enable the history of executes commands etc. You can let the Network Shell start with rlwrap, for example, by adding the following alias to your shell's configuration file (.bashrc or .profile):
+On UNIX you can use the rlwrap utility to enable the history of executed commands etc. You can let the Network Shell start with rlwrap, for example, by adding the following alias to your shell's configuration file (.bashrc or .profile):
 <pre>alias nsh='rlwrap $SORCER_HOME/bin/nsh' </pre>
+
+
+== Troubleshooting ==
+=== Problem with hostname resolution ===
+To run correctly Sorcer needs a properly setup network configuration, in particular, it is very important for the JVM to able to resolve your hostname to a correct IP address - most probably not a loopback interface (127.x.x.x). Sorcer reads the <tt>sorcer.env</tt> file located in SORCER_HOME/configs and sets the hostname for the codeserver (webster) according to the <tt>provider.webster.interface</tt> proprety. By default it is set to <tt>${localhost}</tt>. This value is automatically substituted during the Sorcer booting process by your hostname.
+Sometimes, in particular, on Linux hosts the default <tt>/etc/hosts</tt> file maps your hostname to your loopback interface. In that case Sorcer may run into problems finding the codeserver. Therefore please make sure your <tt>/etc/hosts</tt> resolves your hostname to your external IP.
+
+A similar situation might occur if you invoke a service on the network and the machines involved cannot resolve their partner's hostnames to the correct IP addresses. If you have no DNS or reverse DNS server in your network please set these hostnames in the <tt>/etc/hosts</tt> files of all involved hosts.
+
+
+In the default configuration
+
+Running on loopback
+ The latter case may only make sense if you'd like to work offline, however, 
