@@ -1,4 +1,4 @@
-Welcome to the SORCER Wiki
+
 
 [Getting started with Sorcer](wiki/Getting started with Sorcer)
 
