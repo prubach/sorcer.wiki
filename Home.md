@@ -1,5 +1,5 @@
-[Pomysły](wiki/pomysły)
+Welcome to the SORCER Wiki
 
-[Maven](wiki/maven)
+[Getting started with Sorcer](wiki/Getting started with Sorcer)
 
-[Start new service provider project](wiki/new_provider)
+[Start new service provider project](wiki/Creating new provider with Maven)
