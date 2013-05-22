@@ -36,8 +36,8 @@ The SORCER_HOME variable is not necessary if you only plan to use the basic Sorc
 The Sorcer installation directory (SORCER_HOME) contains the following folders:
 * bin - startup scripts
 * configs - configuration files
-** sorcer.env - the main Sorcer environment config file
-** sorcer.logging - Sorcer logging levels config
+** \ sorcer.env - the main Sorcer environment config file
+** \ sorcer.logging - Sorcer logging levels config
 * docs - documentation and license files
 * examples - examples that demonstrate how to create services in Sorcer
 ** \ prepare-repository.xml - ant script that should be invoked before starting to play with examples.
