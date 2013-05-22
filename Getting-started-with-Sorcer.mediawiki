@@ -9,10 +9,24 @@ Sorcer is cross-platform, so any OS supporting Java 1.6 or higher should be ok b
 
 == Installation ==
 
+=== Distribution ===
 Go to our download page and pick the most suitable distribution:
 * if you're running Windows - use the Windows EXE setup file
-* on other OSes use the JAR installer. After you've downloaded the file you can try double-clicking it, however, depending on your OS configuration this may not invoke the installer. In that case open a terminal window and run <pre>java -jar sorcer-1.0-setup.jar</pre>
+* on other OSes use the JAR installer. After you've downloaded the file you can try double-clicking it, however, depending on your OS configuration this may not invoke the installer. In that case open a terminal window and run <pre>java -jar sorcer-1.0-setup.jar</pre>*
 * if you prefer a manual install please use the zip file.
 
-Setting SORCER_HOME environment variable. 
+=== Installation on a headless machine ===
+If you only have a console based (headless) access to a machine you can perform the installation using the text-based installer by invoking:
+<pre>java  -Djava.awt.headless=true -jar sorcer-1.0-setup.jar</pre>*
 
+=== Setting SORCER_HOME environment variable ===
+
+After the installation it is recommended to set the SORCER_HOME environment variable to point to the main sorcer folder, for example: /home/user/sorcer. 
+
+This step may be omitted on Windows as the Windows installer adds the SORCER_HOME variable automatically, it is, however, required to logout and log back in after the installation to make sure this change is updated in your environment.
+
+On UNIX there are many ways to do it depending on your OS and configuration. You can add it 
+* system-wide to /etc/environment, create a /etc/profile.d/sorcer.sh script
+* per user - by adding it to .profile or .bash_profile etc.
+
+The SORCER_HOME variable is not necessary if you only plan to use the basic Sorcer services provided in the distribution, however, if you'd like to build and run examples or your own service providers you have to add SORCER_HOME to your environment.
