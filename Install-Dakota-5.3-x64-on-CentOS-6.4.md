@@ -8,7 +8,9 @@ It is not an easy task to get the Dakota toolkit (http://dakota.sandia.gov) runn
 `DAKOTA_DIR=/root/Dakota/`
 `export LD_LIBRARY_PATH=$DAKOTA_DIR/lib:/usr/lib64/openmpi/lib:$LD_LIBRARY_PATH`
 `export PATH=$DAKOTA_DIR/bin:$PATH`
+
 1. Now try to call `dakota -version`. It should start and print its version number:
+
 `[root@centosik ~]# dakota -version`
 `DAKOTA version 5.3 released 01/31/2013.`
 `Subversion revision 1541 built Feb 13 2013 04:10:46.`
