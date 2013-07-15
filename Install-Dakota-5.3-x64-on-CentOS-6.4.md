@@ -5,9 +5,9 @@ It is not an easy task to get the Dakota toolkit (http://dakota.sandia.gov) runn
 1. `ln -s /usr/lib64/libXm.so.3 /usr/lib64/libXm.so.2` - this is a nasty hack but it seems to work...
 1. Untar dakota and rename its install directory to Dakota, I've installed it at /root/Dakota
 1. Add the following to your .bashrc: 
-`DAKOTA_DIR=/root/Dakota/ 
-export LD_LIBRARY_PATH=$DAKOTA_DIR/lib:/usr/lib64/openmpi/lib:$LD_LIBRARY_PATH 
-export PATH=$DAKOTA_DIR/bin:$PATH`
+`DAKOTA_DIR=/root/Dakota/ `
+`export LD_LIBRARY_PATH=$DAKOTA_DIR/lib:/usr/lib64/openmpi/lib:$LD_LIBRARY_PATH `
+`export PATH=$DAKOTA_DIR/bin:$PATH `
 
 1. Now try to call `dakota -version`. It should start and print its version number:
 
