@@ -1,13 +1,14 @@
 It is not an easy task to get the Dakota toolkit (http://dakota.sandia.gov) running. Since I had problems getting it to run on Ubuntu I created a fresh CentOS x64 6.4 VM. This is the list of commands required to get the dakota executable to start:
+
 1. Update your centos distribution
-2. `yum install boost-regex boost-signals boost-filesystem openmpi lapack libXpm openmotif-devel openmotif22`
-3. `ln -s /usr/lib64/libXm.so.3 /usr/lib64/libXm.so.2` - this is a nasty hack but it seems to work...
-4. Untar dakota and rename its install directory to Dakota, I've installed it at /root/Dakota
-5. Add the following to your .bashrc:
+1. `yum install boost-regex boost-signals boost-filesystem openmpi lapack libXpm openmotif-devel openmotif22`
+1. `ln -s /usr/lib64/libXm.so.3 /usr/lib64/libXm.so.2` - this is a nasty hack but it seems to work...
+1. Untar dakota and rename its install directory to Dakota, I've installed it at /root/Dakota
+1. Add the following to your .bashrc:
 `DAKOTA_DIR=/root/Dakota/
 export LD_LIBRARY_PATH=$DAKOTA_DIR/lib:/usr/lib64/openmpi/lib:$LD_LIBRARY_PATH
 export PATH=$DAKOTA_DIR/bin:$PATH`
-6. Now try to call `dakota -version`. It should start and print its version number:
+1. Now try to call `dakota -version`. It should start and print its version number:
 `[root@centosik ~]# dakota -version
 DAKOTA version 5.3 released 01/31/2013.
 Subversion revision 1541 built Feb 13 2013 04:10:46.`
