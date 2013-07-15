@@ -4,8 +4,7 @@ It is not an easy task to get the Dakota toolkit (http://dakota.sandia.gov) runn
 1. `yum install boost-regex boost-signals boost-filesystem openmpi lapack libXpm openmotif-devel openmotif22`
 1. `ln -s /usr/lib64/libXm.so.3 /usr/lib64/libXm.so.2` - this is a nasty hack but it seems to work...
 1. Untar dakota and rename its install directory to Dakota, I've installed it at /root/Dakota
-1. Add the following to your .bashrc: 
-
+Add the following to your .bashrc: 
 
      DAKOTA_DIR=/root/Dakota/ 
      export LD_LIBRARY_PATH=$DAKOTA_DIR/lib:/usr/lib64/openmpi/lib:$LD_LIBRARY_PATH 
