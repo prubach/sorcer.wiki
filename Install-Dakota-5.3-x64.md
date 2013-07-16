@@ -20,4 +20,13 @@ And finally try to call `dakota -version`. It should start and print its version
 
 I may have forgotten something, so if it still complains about missing libraries email us, we'll try to help. (dev { this is an AT sign } sorcersoft.com)
 
+Debian 7
+========
+Build from sources
 
+    sudo aptitude install cmake gfortran libblas-dev libboost1.53-dev libboost-filesystem1.53-dev libboost-regex1.53-dev libboost-signals1.53-dev libboost-system1.53-dev liblapack-dev libopenmpi1.6-dev libopenmpi1.6 lesstif2
+    cmake -C $DAK_SRC/cmake/BuildDakotaCustom.cmake $DAK_SRC
+    make
+    sudo make install
+
+update LD_LIBRARY_PATH with /usr/local/lib
