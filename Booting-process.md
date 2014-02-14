@@ -26,7 +26,7 @@
 Profiles
 ========
 
-Profile is a list of boot config files (*config, *opstring or *groovy) and a list of Rio operation strings passed to Rio Monitor.
+Profile is a commonly used list of boot configurations (*config, *opstring or *groovy) and a list of Rio operation strings passed to Rio Monitor.
 Profile can be specified as a path or a name of one of built-in profiles:
 <dl>
 <dt>sorcer</dt>
@@ -36,3 +36,7 @@ Profile can be specified as a path or a name of one of built-in profiles:
 <dt>mix</dt>
 <dd>River, SORCER and Rio services with no services started by Rio Monitor</dd>
 </dl>
+
+Alternatively the list of boot configuration files can be passed as sorcer-boot parameters and operational strings for the Rio Monitor can be passed as an environment variable
+```
+    JAVA_OPTS="-Dsorcer.rio.monitor.initialOpStrings=<list of files separated with : on UNIX or ; on Windows>"
