@@ -19,5 +19,6 @@
          1. start ForkingLauncher -Mforce-direct
 1. SorcerLauncher    <------- API calls
     1. install
-    2. read profile
+    1. read profile
+    1. read env RIO_HOME
     1. create and start ServiceStarter
