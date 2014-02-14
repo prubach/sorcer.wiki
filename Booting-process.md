@@ -22,3 +22,17 @@
     1. install
     1. read profile
     1. create and start ServiceStarter
+
+Profiles
+========
+
+Profile is a list of boot config files (*config, *opstring or *groovy) and a list of Rio operation strings passed to Rio Monitor.
+Profile can be specified as a path or a name of one of built-in profiles:
+<dl>
+<dt>sorcer</dt>
+<dd>River and SORCER services</dd>
+<dt>rio</dt>
+<dd>River and Rio service. SORCER services started by Rio Monitor</dd>
+<dt>mix</dt>
+<dd>River, SORCER and Rio services with no services started by Rio Monitor</dd>
+</dl>
