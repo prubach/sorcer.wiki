@@ -3,6 +3,7 @@
     1. setup classpath
     1. start Sorcer in a new process
 1. Sorcer (main/cli)    <------- script/system exec
+    1. check sorcer.home
     1. parse options
     1. ensure logging properties
     1. decide forking/direct
