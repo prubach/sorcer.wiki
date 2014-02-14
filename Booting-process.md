@@ -1,8 +1,5 @@
 1. ForkingLauncher    <------- API calls
-    1. check environment
-    1. set properties like
-        * security
-        * logging
+    1. override system properties and environment variables
     1. start Sorcer in a new process
 1. Sorcer (main/cli)    <------- script/system exec
     1. parse options
