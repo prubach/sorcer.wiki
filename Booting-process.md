@@ -15,7 +15,7 @@
          1. install logging (jul-to-slf4j, rio-logging)
          1. start SorcerLauncher
     1. if fork
-         1. start ForkingLauncher
+         1. start ForkingLauncher -Mforce-direct
 1. SorcerLauncher    <------- API calls
     1. install
     2. read profile
