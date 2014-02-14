@@ -20,4 +20,5 @@
          1. start ForkingLauncher
 1. SorcerLauncher    <------- API calls
     1. install
-    1. ServiceStarter
+    2. read profile
+    1. create and start ServiceStarter
