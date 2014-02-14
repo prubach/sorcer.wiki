@@ -26,6 +26,8 @@
 Profiles
 ========
 
+Profile is a [sorcer.launcher.Profile](/sorcersoft/sorcer/blob/HEAD/sos/sos-launch/sorcer-launcher-base/src/main/java/sorcer/launcher/Profile.java) object serialized with java.beans.XMLEncoder.
+
 Profile is a commonly used list of boot configurations (*config, *opstring or *groovy) and a list of Rio operation strings passed to Rio Monitor.
 Profile can be specified as a path or a name of one of built-in profiles:
 <dl>
