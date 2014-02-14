@@ -18,7 +18,7 @@
     1. if fork
          1. start ForkingLauncher -Mforce-direct
 1. SorcerLauncher    <------- API calls
-    1. override RIO_HOME, SORCER_HOME
+    1. override RIO_HOME, SORCER_HOME, SORCER_EXT
     1. install
     1. read profile
     1. create and start ServiceStarter
