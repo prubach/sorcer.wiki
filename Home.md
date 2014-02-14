@@ -4,4 +4,4 @@
 
 [Troubleshooting](wiki/Troubleshooting)
 
-[Booting process](wiki/Boot)
+[Booting process](wiki/Booting process)
