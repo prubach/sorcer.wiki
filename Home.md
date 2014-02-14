@@ -3,3 +3,5 @@
 [Start new service provider project](wiki/Creating new provider with Maven)
 
 [Troubleshooting](wiki/Troubleshooting)
+
+[Booting process](wiki/Boot)
