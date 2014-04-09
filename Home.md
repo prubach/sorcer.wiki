@@ -5,3 +5,5 @@
 [Troubleshooting](wiki/Troubleshooting)
 
 [Booting process](wiki/Booting process)
+
+[Features (Java programming)](wiki/Features)
