@@ -23,9 +23,11 @@ You should have:
     Uninstaller
 
 test:
+
     $ sorcer-boot
 
 if:
+
     bash-4.1$ sorcer-boot 
     [main] ERROR sorcer.util.IOUtils - File not writable: /local/sorcer/sorcer-com/logs
     Exception in thread "main" java.io.IOException: File not writable: /local/sorcer/sorcer-com/logs
@@ -40,7 +42,9 @@ ensure write permission on:
 
 
 if :
-    ERROR 12:06:55.355 [[[SORCER] Rendezvous-mdzikowski-init-1] SpcTkr-Rendezvous-mdzikowski-1]             sorcer.service.space.SpaceAccessor - Problem connecting to JavaSpace
+
+    ERROR 12:06:55.355 [[[SORCER] Rendezvous-mdzikowski-init-1] SpcTkr-Rendezvous-mdzikowski-1]   
+          sorcer.service.space.SpaceAccessor - Problem connecting to JavaSpace
 
 then:
 clean $SORCER_HOME/databases (you will lose all data of unfinished tasks/exertions)
@@ -56,6 +60,7 @@ clean $SORCER_HOME/databases (you will lose all data of unfinished tasks/exertio
 6. Test if everything is ok, click on topmost project -> build
 
 Now you have:
+
     ls ~/NetbeansProjects/YOURPNAME
     YOURPNAME-api  
     YOURPNAME-dl
@@ -69,6 +74,7 @@ Now you have:
 
 
 try running 
+
     $sorcer-boot :YOURPNAME-cfg
 
 
