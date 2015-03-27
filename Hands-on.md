@@ -4,17 +4,17 @@
 
 environment:
 
-SORCER_HOME=/local/sorcer/sorcer-com
+    SORCER_HOME=/local/sorcer/sorcer-com
 
-$ ls $SORCER_HOME
-bin
-configs
-databases
-deploy
-docs
-examples
-examples-com
-lib
+    $ ls $SORCER_HOME
+    bin
+    configs
+    databases
+    deploy
+    docs
+    examples
+    examples-com
+    lib
 logs
 netlets
 sorcer-modeling
