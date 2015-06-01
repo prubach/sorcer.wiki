@@ -27,41 +27,36 @@ environment:
 
 test:
 in: /local/sorcer/DEV/mstc-engineering-open
-    $ gradle tasks
-....
-    $ gradle startSorcer
-or
-    $ gr sS
+should be owned by You, or copy to: /local/sorcer/DEV/mstc-engineering-open_USER
 
-to terminate
-    $ gr tS
+     $ gradle clean install
+     $ cd ./sbin
+     $ gr gen
+     $ gradle tasks
+     $ gradle startSorcer
 or
+
+    $ gr sS
+    
+to terminate
+
+    $ gr tS
+    
+or
+
     $ gradle terminateSorcer
 
-if:
+## Starting preparing ESAV (demo model)
 
-    bash-4.1$ sorcer-boot 
-    [main] ERROR sorcer.util.IOUtils - File not writable: /local/sorcer/sorcer-com/logs
-    Exception in thread "main" java.io.IOException: File not writable: /local/sorcer/sorcer-com/logs
-	at sorcer.util.IOUtils.ensureFile(IOUtils.java:107)
-	at sorcer.installer.Installer.isInstallRequired(Installer.java:82)
-	at sorcer.installer.Installer.main(Installer.java:72)
-    INFO Running SORCER without arguments; implying -Pmix
-    ....
+start air-vehicle provider:
 
-ensure write permission on:
-    $SORCER_HOME/{logs,databases}
+     $ cd /local/sorcer/DEV/mstc-engineering-open/apps/av/provider
+     $ gr startme
 
+start esav-model:
 
-if :
-
-    ERROR 12:06:55.355 [[[SORCER] Rendezvous-mdzikowski-init-1] SpcTkr-Rendezvous-mdzikowski-1]   
-          sorcer.service.space.SpaceAccessor - Problem connecting to JavaSpace
-
-then:
-clean $SORCER_HOME/databases (you will lose all data of unfinished tasks/exertions)
-
-
+     $ cd /local/sorcer/DEV/mstc-engineering-open/products/esav-mdl
+     $ gr startme
 
 ## Creating first own provider
 1. run NTL Designer 
