@@ -58,6 +58,29 @@ start esav-model:
      $ cd /local/sorcer/DEV/mstc-engineering-open/products/esav-mdl
      $ gr startme
 
+
+     $ cd /local/sorcer/DEV/mstc-engineering-open/sbin
+     bash-4.1$ ./scu -lp
+     Service Shell-$USER
+     Exert Monitor-$USER
+     Almanac-$USER
+     Engineering-Esav-Demo-Model-$USER
+     Rendezvous-$USER
+     Database Storage-$USER
+     Engineering-AirVehicle-$USER
+     Cataloger-$USER
+
+     bash-4.1$ ./smc -prv Engineering-Esav-Demo-Model-$USER -pm
+     design vars
+     ===========
+     ^    maxChamberWingV                 = 0.0
+     ^    camberLocationWingV             = 0.0
+     ...
+     
+
+
+
+
 ## Creating first own provider
 1. run NTL Designer 
 2. **do not install updates to NTL Designer**
