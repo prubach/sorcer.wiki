@@ -1,30 +1,42 @@
 # Hand on SORCER
 
+## Info
+
+(our) Directory structure:
+
+
+
 ## Prerequisite
 
+    bash-4.1$ pwd
+     /local/sorcer
+    bash-4.1$ ls -la
+     designer
+     DEV
+     NetBeansProjects
+     OLD
+     sorcer-com -> /local/sorcer/sorcer-com-5.2.0
+     sorcer-com-5.2.0 -> /local/sorcer/DEV/sorcersoft.com/distribution-com/build/sorcer-com-5.2.0
+     support
+
+    bash-4.1$ pwd
+     /local/sorcer
+    
 environment:
-
-    SORCER_HOME=/local/sorcer/sorcer-com
-
-You should have:
-
-    $ ls $SORCER_HOME
-    bin
-    configs
-    databases
-    deploy
-    docs
-    examples
-    examples-com
-    lib
-    logs
-    netlets
-    sorcer-modeling
-    Uninstaller
+    ./support/supportEnv.sh
 
 test:
+in: /local/sorcer/DEV/mstc-engineering-open
+    $ gradle tasks
+....
+    $ gradle startSorcer
+or
+    $ gr sS
 
-    $ sorcer-boot
+to terminate
+    $ gr tS
+or
+    $ gradle terminateSorcer
 
 if:
 
