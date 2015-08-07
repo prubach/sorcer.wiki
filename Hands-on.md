@@ -1,10 +1,12 @@
 # Hand on SORCER
 
+
+
+
+
 ## Info
 
 (our) Directory structure:
-
-
 
 ## Prerequisite
 
@@ -14,16 +16,15 @@
      designer
      DEV
      NetBeansProjects
-     OLD
-     sorcer-com -> /local/sorcer/sorcer-com-5.2.0
-     sorcer-com-5.2.0 -> /local/sorcer/DEV/sorcersoft.com/distribution-com/build/sorcer-com-5.2.0
+     sorcer-com -> /local/sorcer/sorcer-com-5.3.4
+     sorcer-com-5.3.4 -> /local/sorcer/DEV/distributions/sorcer-modeling-2.5.4
      support
 
     bash-4.1$ pwd
-     /local/sorcer
+     /local/sorcer/DEV/mstc-engineering-open
     
 environment:
-    ./support/supportEnv.sh
+    source ./support/supportEnv.sh
 
 test:
 in: /local/sorcer/DEV/mstc-engineering-open
@@ -59,6 +60,12 @@ start esav-model:
      $ gr startme
 
 
+Start Web Console (localhost:8080)
+     $ cd local/sorcer/DEV/tools
+     $ gr runReq
+
+
+Or/and use CLI tool
      $ cd /local/sorcer/DEV/mstc-engineering-open/sbin
      bash-4.1$ ./scu -lp
      Service Shell-$USER
