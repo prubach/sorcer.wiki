@@ -86,15 +86,16 @@ Or/and use CLI tool
      
 
 
-
+#Rosen-Suzuki model
+     $ cd /local/sorcer/DEV/mstc-engineering-open/apps/rosensuzuki/requestor
+     $ gr startOptiModel
 
 ## Creating first own provider
 1. run NTL Designer 
-2. **do not install updates to NTL Designer**
-3. File -> new project -> Sorcer Provider -> Customizable Sorcer provider
-4. Project Name and ArtifactID - name of the provider, should not contain "-"
-5. (Jython project was usedin this tutorial)
-6. Test if everything is ok, click on topmost project -> build
+2. File -> new project -> Sorcer Provider -> Customizable Sorcer provider
+3. Project Name and ArtifactID - name of the provider, should not contain "-"
+4. (Jython project was usedin this tutorial)
+5. Test if everything is ok, click on topmost project -> build
 
 Now you have:
 
